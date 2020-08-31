@@ -14,5 +14,5 @@ This is a collection of addons with known issues.
 | HealBot |  N/A | Also shows "HealBot Data" and "HealBot English Localization" in app | Missing dependency linking it to main addon in `.toc`. |
 | KuiNameplates |  [Github issue](https://github.com/kesava-wow/kuinameplates2/issues/472) | Not shown in app | Does not have a `Version` tag in the `.toc`. |
 | Mythic Dungeon Tools |  N/A | Also shows "Method Dungeon Tools - DB" in app | Missing dependency linking it to main addon in `.toc`. |
-| NameplateCooldowns |  N/A | Not shown in app |Does not have a `Version` tag in the `.toc`. |
+| NameplateCooldowns | [Github issue](https://github.com/casualshammy/NameplateCooldowns/issues/23) | Not shown in app |Does not have a `Version` tag in the `.toc`. |
 | World Quest Tracker |  N/A | Not shown in app | Does not have a `Version` tag in the `.toc`. |
