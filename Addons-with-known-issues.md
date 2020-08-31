@@ -12,7 +12,7 @@ This is a collection of addons with known issues.
 | HandyNotes: Visions of N'Zoth |  N/A | Not shown in app | Is considered sub-addon by app due to dependency and naming. |
 | HealBot |  N/A | Always shows `Update` button | The remote version presented by api does not match the one in download. |
 | HealBot |  N/A | Also shows "HealBot Data" and "HealBot English Localization" in app | Missing dependency linking it to main addon in `.toc`. |
-| KuiNameplates |  N/A | Not shown in app | Does not have a `Version` tag in the `.toc`. |
+| KuiNameplates |  [Github issue](https://github.com/kesava-wow/kuinameplates2/issues/472) | Not shown in app | Does not have a `Version` tag in the `.toc`. |
 | Mythic Dungeon Tools |  N/A | Also shows "Method Dungeon Tools - DB" in app | Missing dependency linking it to main addon in `.toc`. |
 | NameplateCooldowns |  N/A | Not shown in app |Does not have a `Version` tag in the `.toc`. |
 | World Quest Tracker |  N/A | Not shown in app | Does not have a `Version` tag in the `.toc`. |
