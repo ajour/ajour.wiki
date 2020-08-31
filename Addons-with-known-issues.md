@@ -4,7 +4,7 @@ This is a collection of addons with known issues.
 |--------|:--------:|--------|--------|
 | Altoholic |  [Github issue](https://github.com/teelolws/Altoholic-Retail/issues/92) | Always shows `Update` button | The remote version presented by api does not match the one in download. |
 | Altoholic |  N/A | Also shows "DataStore by Thaoky" in app | Is considered a main addon by app due to naming. |
-| Angry Keystones |  N/A | Not shown in app | Does not have a `Version` tag in the `.toc`. |
+| Angry Keystones |  [Wowace issue](https://www.wowace.com/projects/angry-keystones/issues/43) | Not shown in app | Does not have a `Version` tag in the `.toc`. |
 | Atlas Classic WoW |  N/A | Not shown in app | Is considered sub-addon by app due to dependency and naming. |
 | Details |  [Github issue](https://github.com/Tercioo/Details-Damage-Meter/issues/92) | Not shown in app | Does not have a `Version` tag in the `.toc`. |
 | HandyNotes - Argus |  N/A | Not shown in app | Is considered sub-addon by app due to dependency and naming. |
