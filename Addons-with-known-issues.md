@@ -2,7 +2,7 @@ This is a collection of addons with known issues.
 
 | Addon | Link | Symptom | Issue |
 |--------|:--------:|--------|--------|
-| Altoholic |  N/A | Always shows `Update` button | The remote version presented by api does not match the one in download. |
+| Altoholic |  [Github issue](https://github.com/teelolws/Altoholic-Retail/issues/92) | Always shows `Update` button | The remote version presented by api does not match the one in download. |
 | Altoholic |  N/A | Also shows "DataStore by Thaoky" in app | Is considered a main addon by app due to naming. |
 | Angry Keystones |  N/A | Not shown in app | Does not have a `Version` tag in the `.toc`. |
 | Atlas Classic WoW |  N/A | Not shown in app | Is considered sub-addon by app due to dependency and naming. |
