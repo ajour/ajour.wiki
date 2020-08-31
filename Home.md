@@ -2,3 +2,4 @@
 Welcome to the Ajour wiki! Please feel free to edit this, but be respectful.
 
 ## Sections
+- [Addons with known issues](https://github.com/casperstorm/ajour/wiki/Addons-with-known-issues)
