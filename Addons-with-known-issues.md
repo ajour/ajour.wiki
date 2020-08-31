@@ -13,5 +13,5 @@ This is a collection of addons with known issues.
 | HealBot |  N/A | Always shows `Update` button | The remote version presented by api does not match the one in download. |
 | HealBot |  N/A | Also shows "HealBot Data" and "HealBot English Localization" in app | Missing dependency linking it to main addon in `.toc`. |
 | KuiNameplates |  [Github issue](https://github.com/kesava-wow/kuinameplates2/issues/472) | Not shown in app | Does not have a `Version` tag in the `.toc`. |
-| Mythic Dungeon Tools |  N/A | Also shows "Method Dungeon Tools - DB" in app | Missing dependency linking it to main addon in `.toc`. |
+| Mythic Dungeon Tools |  [Github issue](https://github.com/Nnoggie/MythicDungeonTools/issues/158) | Also shows "Method Dungeon Tools - DB" in app | Missing dependency linking it to main addon in `.toc`. |
 | World Quest Tracker |  [Github issue](https://github.com/Tercioo/World-Quest-Tracker/issues/10) | Not shown in app | Does not have a `Version` tag in the `.toc`. |
