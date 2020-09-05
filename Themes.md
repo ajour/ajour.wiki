@@ -55,5 +55,28 @@ palette:
   error: '#ff5555'
 ```
 
+# [Solarized](https://ethanschoonover.com/solarized/)
+```yaml
+name: Solarlized Dark
+palette:
+  primary: '#c84b1b'
+  secondary: '#1f85d0'
+  surface: '#093642'
+  on_surface: '#7f8d8f'
+  background: '#012b36'
+  error: '#b33232'
+```
+```yaml
+name: Solarlized Light
+palette:
+  primary: '#c84b1b'
+  secondary: '#1f85d0'
+  surface: '#eee8d5'
+  on_surface: '#596e75'
+  background: '#fdf6e3'
+  error: '#b33232'
+```
+
+
 
 
