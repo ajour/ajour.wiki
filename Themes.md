@@ -41,8 +41,18 @@ palette:
   on_surface: '#3C3836'
   background: '#FBF1C7'
   error: '#CC241D'
+```
 
-
+# [Dracula](https://draculatheme.com/)
+```yaml
+name: Dracula
+palette:
+  primary: '#4ef67a'
+  secondary: '#e970b7'
+  surface: '#44475a'
+  on_surface: '#ebebe5'
+  background: '#282a36'
+  error: '#ff5555'
 ```
 
 
