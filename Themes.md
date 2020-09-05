@@ -57,7 +57,7 @@ palette:
 
 # [Solarized](https://ethanschoonover.com/solarized/)
 ```yaml
-name: Solarlized Dark
+name: Solarized Dark
 palette:
   primary: '#c84b1b'
   secondary: '#1f85d0'
@@ -67,7 +67,7 @@ palette:
   error: '#b33232'
 ```
 ```yaml
-name: Solarlized Light
+name: Solarized Light
 palette:
   primary: '#c84b1b'
   secondary: '#1f85d0'
