@@ -12,6 +12,18 @@ Windows:
 
 Below are some examples based on popular editor themes.
 
+# [Dracula](https://draculatheme.com/)
+```yaml
+name: Dracula
+palette:
+  primary: '#4ef67a'
+  secondary: '#e970b7'
+  surface: '#44475a'
+  on_surface: '#ebebe5'
+  background: '#282a36'
+  error: '#ff5555'
+```
+
 # [Gruvbox](https://github.com/morhetz/gruvbox)
 ```yaml
 name: Gruvbox Dark
@@ -34,16 +46,16 @@ palette:
   error: '#CC241D'
 ```
 
-# [Dracula](https://draculatheme.com/)
+# [Nord](https://www.nordtheme.com/)
 ```yaml
-name: Dracula
+name: Nord
 palette:
-  primary: '#4ef67a'
-  secondary: '#e970b7'
-  surface: '#44475a'
-  on_surface: '#ebebe5'
-  background: '#282a36'
-  error: '#ff5555'
+  primary: '#A3BE8C'
+  secondary: '#B48EAD'
+  surface: '#4c566a'
+  on_surface: '#d8dee9'
+  background: '#2E3440'
+  error: '#BD6069'
 ```
 
 # [Solarized](https://ethanschoonover.com/solarized/)
@@ -66,16 +78,4 @@ palette:
   on_surface: '#596e75'
   background: '#fdf6e3'
   error: '#b33232'
-```
-# [Nord](https://www.nordtheme.com/)
-
-```yaml
-name: Nord
-palette:
-  primary: '#A3BE8C'
-  secondary: '#B48EAD'
-  surface: '#4c566a'
-  on_surface: '#d8dee9'
-  background: '#2E3440'
-  error: '#BD6069'
 ```
