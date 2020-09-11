@@ -1,5 +1,8 @@
-Ajour supports custom user generated themes.  
-A theme should be placed in the `themes` folder, which you will find here:
+Ajour supports custom user generated themes.
+
+To add a new theme, save it as a YAML file. E.g. `example.yml`.
+
+And place it in a folder titled `themes`, in this location:
 
 macOS / Linux:
 - `$HOME/.config/ajour/themes`
@@ -7,19 +10,7 @@ macOS / Linux:
 Windows:
 - `%APPDATA%\ajour\themes`
 
-Each theme file needs to be a YAML file: `example.yml`.
-
-# [Nord](https://www.nordtheme.com/)
-```yaml
-name: Nord
-palette:
-  primary: '#A3BE8C'
-  secondary: '#B48EAD'
-  surface: '#4c566a'
-  on_surface: '#d8dee9'
-  background: '#2E3440'
-  error: '#BD6069'
-```
+Below are some examples based on popular editor themes.
 
 # [Gruvbox](https://github.com/morhetz/gruvbox)
 ```yaml
@@ -76,7 +67,15 @@ palette:
   background: '#fdf6e3'
   error: '#b33232'
 ```
+# [Nord](https://www.nordtheme.com/)
 
-
-
-
+```yaml
+name: Nord
+palette:
+  primary: '#A3BE8C'
+  secondary: '#B48EAD'
+  surface: '#4c566a'
+  on_surface: '#d8dee9'
+  background: '#2E3440'
+  error: '#BD6069'
+```
