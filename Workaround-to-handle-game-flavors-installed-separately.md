@@ -5,8 +5,8 @@ This guide describes a workaround using Windows terminology, but a similar worka
 Ajour currently only supports game flavors that are all installed under the same WoW folder.
 
 So, using Windows paths as an example, with the `_retail_` and `_classic_` folders installed in these locations:
-* C:\Program Files (x86)\World of Warcraft\_retail_
-* C:\Program Files (x86)\World of Warcraft\_classic_
+* C:\Program Files (x86)\World of Warcraft\\\_retail\_
+* C:\Program Files (x86)\World of Warcraft\\\_classic\_
 
 The user would configure Ajour to use this path:
 C:\Program Files (x86)\World of Warcraft
