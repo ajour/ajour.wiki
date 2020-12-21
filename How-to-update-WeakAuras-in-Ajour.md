@@ -9,4 +9,3 @@ You need to have the WeakAura addon installed. This you can find in the Catalog 
 - Now in World of Warcraft you type `/reload`, then type `/wa` to pull up WeakAuars.
 - You should see an update icon on each aura which was updated. Apply the updates by pressing the icon.
 - After all updates are done, type `/reload` again.
-- Done.
