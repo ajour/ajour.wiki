@@ -1,7 +1,7 @@
 This guide will show you how to use Ajour to update your WeakAuras and Plater scripts from [Wago](https://wago.io/).
 
 ## Prerequisites
-You need to have the WeakAura and/or Plater addon installed. This you can find in the Catalog from within Ajour.
+You need to have the WeakAuras and/or Plater addon installed. This you can find in the Catalog from within Ajour.
 
 ## WeakAuras
 - Press `Wago` in the menu bar.
