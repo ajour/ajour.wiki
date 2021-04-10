@@ -3,7 +3,7 @@ This guide will show you how to use Ajour to update your WeakAuras and Plater sc
 ## Prerequisites
 You need to have the WeakAura and/or Plater addon installed. This you can find in the Catalog from within Ajour.
 
-## WeakAura
+## WeakAuras
 - Press `Wago` in the menu bar.
 - Press `Update All` to update all scripts that have a pending update. Notice if it's greyed out, there are no updates.
 - Now in World of Warcraft you type `/reload`, then type `/wa` to pull up WeakAuras.
