@@ -15,4 +15,4 @@ For inspiration on how to do this, you can have a look at one of @casperstorm 's
 
 And here is the github action workflow he uses to create the releases: https://github.com/casperstorm/overshields/blob/main/.github/workflows/release_to_draft.yml
 
-[Information above extracted from issue #626.]
+[Information above extracted from [issue #626](https://github.com/ajour/ajour/issues/626).]
